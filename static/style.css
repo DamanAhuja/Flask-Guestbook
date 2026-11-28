@@ -1,0 +1,8 @@
+body { font: 16px system-ui, sans-serif; background: #fbf8f1; color: #222; margin: 0; padding: 20px; }
+h1 a { font-size: 14px; margin-left: 8px; }
+form { display: grid; gap: 8px; margin-bottom: 20px; }
+input, textarea { font: inherit; padding: 8px; border: 1px solid #d8cfbd; border-radius: 8px; }
+button { padding: 10px; border: 0; border-radius: 8px; background: #3b6e8f; color: #fff; font: inherit; }
+.e { border-bottom: 1px solid #ece4d2; padding: 10px 0; }
+.e small, .empty { color: #998f7a; }
+a { color: #3b6e8f; }
